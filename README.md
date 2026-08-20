@@ -1,5 +1,3 @@
-Here is the **full updated README in one piece**, including **MySQL, SQL, DBMS**, your portfolio, Data Science, Java, Web Development, and projects.
-
 # 👋 Hi, I'm Aditya Raghuvanshi
 
 ### 💻 B.Tech IT Student | Python • Data Science • Java • Web Development • AI/ML
@@ -140,7 +138,7 @@ My personal portfolio showcasing my projects, skills, technologies, and developm
   </a>
 </p>
 
-🔗 **Portfolio:** [https://aditya-raghuvanshi.vercel.app](https://aditya-raghuvanshi.vercel.app)
+🔗 **Portfolio:** https://aditya-raghuvanshi.vercel.app
 
 ---
 
