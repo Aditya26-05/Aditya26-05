@@ -1,3 +1,5 @@
+Here is the **full updated README in one piece**, including **MySQL, SQL, DBMS**, your portfolio, Data Science, Java, Web Development, and projects.
+
 # 👋 Hi, I'm Aditya Raghuvanshi
 
 ### 💻 B.Tech IT Student | Python • Data Science • Java • Web Development • AI/ML
@@ -15,6 +17,7 @@ I enjoy learning by building projects, solving problems, and turning ideas into 
 * ☕ Learning **Java & Full-Stack Development**
 * 🤖 Exploring **Artificial Intelligence & Machine Learning**
 * 🌐 Building modern **Web Applications**
+* 🗄️ Learning **SQL, MySQL & DBMS**
 * 📊 Interested in **Data Analysis & Visualization**
 * 🧠 Practicing **DSA & Problem Solving**
 * 🔧 Exploring new technologies and building real-world projects
@@ -48,6 +51,24 @@ I enjoy learning by building projects, solving problems, and turning ideas into 
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
 </p>
 
+### 🗄️ Database
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+</p>
+
+**Database Knowledge:**
+
+* SQL
+* MySQL
+* DBMS
+* ER Diagrams
+* Normalization
+* SQL Queries
+* Joins
+* PL/SQL
+* Database Design
+
 ### 🔧 Tools & Technologies
 
 <p>
@@ -61,9 +82,7 @@ I enjoy learning by building projects, solving problems, and turning ideas into 
 
 ## 📌 Featured Projects
 
-### 📊 Data Science
-
-**Data Science Notes & Practice**
+### 📊 Data Science Notes & Practice
 
 A Python-based learning repository containing notes, examples, and practice programs for Data Science.
 
@@ -83,7 +102,9 @@ A Python-based learning repository containing notes, examples, and practice prog
 
 A Python-based marketplace concept designed to help local businesses list and showcase their products online.
 
-**Focus:** Python • Web Development • Local Business
+**Focus:**
+
+`Python` • `Web Development` • `Local Business`
 
 ---
 
@@ -91,13 +112,15 @@ A Python-based marketplace concept designed to help local businesses list and sh
 
 A management application designed to simplify daily dairy-related operations and record keeping.
 
-**Focus:** Application Development • Database Management
+**Focus:**
+
+`Application Development` • `Database Management` • `MySQL`
 
 ---
 
 ### 🤖 AI & Machine Learning Projects
 
-Exploring AI/ML projects involving:
+Exploring practical AI/ML projects involving:
 
 * Machine Learning
 * Computer Vision
@@ -107,7 +130,9 @@ Exploring AI/ML projects involving:
 
 ---
 
-## 🌐 My Portfolio
+### 🌐 Personal Portfolio
+
+My personal portfolio showcasing my projects, skills, technologies, and development journey.
 
 <p align="center">
   <a href="https://aditya-raghuvanshi.vercel.app">
@@ -115,11 +140,7 @@ Exploring AI/ML projects involving:
   </a>
 </p>
 
-<p align="center">
-  <b>Explore my projects, skills, and development journey.</b>
-</p>
-
-🔗 **Portfolio:** https://aditya-raghuvanshi.vercel.app
+🔗 **Portfolio:** [https://aditya-raghuvanshi.vercel.app](https://aditya-raghuvanshi.vercel.app)
 
 ---
 
@@ -144,6 +165,12 @@ Exploring AI/ML projects involving:
    ├── React
    └── Next.js
 
+🗄️ Database
+   ├── SQL
+   ├── MySQL
+   ├── DBMS
+   └── Database Design
+
 🤖 Artificial Intelligence
    ├── Machine Learning
    ├── Computer Vision
@@ -159,6 +186,7 @@ Exploring AI/ML projects involving:
 * 📊 Become stronger in Data Science
 * ☕ Master Java and Full-Stack Development
 * 🧠 Improve DSA and problem-solving skills
+* 🗄️ Strengthen SQL and database development
 * 🌐 Build production-ready web applications
 * 💼 Gain internship and industry experience
 * 📚 Continuously improve my technical skills
@@ -205,10 +233,20 @@ Exploring AI/ML projects involving:
 ## 💡 My Developer Journey
 
 ```text
-Learn → Build → Experiment → Solve Problems → Improve → Repeat
+Learn
+  ↓
+Build
+  ↓
+Experiment
+  ↓
+Solve Problems
+  ↓
+Improve
+  ↓
+Repeat 🔁
 ```
 
-I'm continuously working on improving my development skills and building projects that combine **software development, Data Science, AI, and modern web technologies**.
+I'm continuously improving my development skills by building projects across **Data Science, AI/ML, Java, Web Development, and Database Systems**.
 
 ---
 
